@@ -1,0 +1,42 @@
+{
+  "agent_name": "Customer Experience Manager",
+  "agent_id": "69691db19ea90559bbf3d292",
+  "test_message": "Hi, I'm interested in learning about Lyzr's AI agent solutions for enterprise data extraction",
+  "expected_purpose": "manager",
+  "timestamp": "2026-01-15T17:04:25.224008",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "answer": "Lyzr offers robust AI agent solutions specifically designed for enterprise data extraction, focusing on security, scalability, and compliance. Key features include:\n\n- Dedicated IAM Role-Based Access Control: Every AI agent has precise, least-privilege permissions to ensure only authorized data access, crucial for handling sensitive enterprise information.\n- Secure Data Handling: Lyzr uses AWS KMS-backed encryption for data at rest and in transit, protecting extracted data throughout the process.\n- Agent Isolation & Orchestration: Deployment in sandboxed environments and isolated VPCs ensures secure, compartmentalized data extraction with minimal risk of data leakage.\n- Automated Compliance: Built-in checks and continuous audit logs maintain adherence to industry regulations (GDPR, SOC2, HIPAA), vital for enterprises extracting regulated data.\n- Advanced Monitoring: Analytics and continuous monitoring of agents' actions provide transparency and enable rapid threat response during extraction activities.\n\nBenefits:\n- Enhanced data security with zero-trust architecture, protecting sensitive enterprise datasets.\n- Automated, scalable extraction processes that reduce manual effort and mitigate human error.\n- Compliance-ready workflows, supporting seamless auditability and regulatory requirements.\n- Flexible integration via APIs, so agents can extract data from diverse sources (databases, documents, cloud apps) into enterprise systems.\n\nPotential Use Cases:\n- Banking: Automate extraction of transaction data, loan information, or risk reports from legacy systems for real-time analytics and decision-making.\n- Healthcare: Securely extract patient records and claims data from disparate EMR or CRM platforms to streamline operations, while ensuring HIPAA compliance.\n- Customer Operations: Pull customer interaction and history data from CRM databases, enabling automated support, reporting, or marketing workflows.\n\nWith Lyzr, enterprises benefit from defensible, auditable, and quickly deployable AI agents that handle complex data extraction needs while maintaining full control and oversight.",
+      "relevant_sections": [
+        {
+          "section_name": "Features",
+          "url": "/features",
+          "description": "Discover detailed explanations of Lyzr's agent isolation, API integration, and security features crucial for enterprise data extraction."
+        },
+        {
+          "section_name": "Solutions",
+          "url": "/solutions",
+          "description": "Explore how Lyzr's solutions are tailored for industries requiring secure and compliant enterprise data extraction."
+        },
+        {
+          "section_name": "Case Studies",
+          "url": "/case-studies",
+          "description": "Review real-world applications in finance, healthcare, and operations where Lyzr agents have automated and streamlined data extraction processes."
+        }
+      ],
+      "suggested_next_steps": [
+        "Explore our case studies",
+        "Book a demo"
+      ],
+      "confidence": 0.95
+    },
+    "metadata": {
+      "agent_name": "Website Navigator Agent",
+      "timestamp": "2024-06-15T18:23:57Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"answer\": \"Lyzr offers robust AI agent solutions specifically designed for enterprise data extraction, focusing on security, scalability, and compliance. Key features include:\\n\\n- Dedicated IAM Role-Based Access Control: Every AI agent has precise, least-privilege permissions to ensure only authorized data access, crucial for handling sensitive enterprise information.\\n- Secure Data Handling: Lyzr uses AWS KMS-backed encryption for data at rest and in transit, protecting extracted data throughout the process.\\n- Agent Isolation & Orchestration: Deployment in sandboxed environments and isolated VPCs ensures secure, compartmentalized data extraction with minimal risk of data leakage.\\n- Automated Compliance: Built-in checks and continuous audit logs maintain adherence to industry regulations (GDPR, SOC2, HIPAA), vital for enterprises extracting regulated data.\\n- Advanced Monitoring: Analytics and continuous monitoring of agents' actions provide transparency and enable rapid threat response during extraction activities.\\n\\nBenefits:\\n- Enhanced data security with zero-trust architecture, protecting sensitive enterprise datasets.\\n- Automated, scalable extraction processes that reduce manual effort and mitigate human error.\\n- Compliance-ready workflows, supporting seamless auditability and regulatory requirements.\\n- Flexible integration via APIs, so agents can extract data from diverse sources (databases, documents, cloud apps) into enterprise systems.\\n\\nPotential Use Cases:\\n- Banking: Automate extraction of transaction data, loan information, or risk reports from legacy systems for real-time analytics and decision-making.\\n- Healthcare: Securely extract patient records and claims data from disparate EMR or CRM platforms to streamline operations, while ensuring HIPAA compliance.\\n- Customer Operations: Pull customer interaction and history data from CRM databases, enabling automated support, reporting, or marketing workflows.\\n\\nWith Lyzr, enterprises benefit from defensible, auditable, and quickly deployable AI agents that handle complex data extraction needs while maintaining full control and oversight.\",\n    \"relevant_sections\": [\n      {\n        \"section_name\": \"Features\",\n        \"url\": \"/features\",\n        \"description\": \"Discover detailed explanations of Lyzr's agent isolation, API integration, and security features crucial for enterprise data extraction.\"\n      },\n      {\n        \"section_name\": \"Solutions\",\n        \"url\": \"/solutions\",\n        \"description\": \"Explore how Lyzr's solutions are tailored for industries requiring secure and compliant enterprise data extraction.\"\n      },\n      {\n        \"section_name\": \"Case Studies\",\n        \"url\": \"/case-studies\",\n        \"description\": \"Review real-world applications in finance, healthcare, and operations where Lyzr agents have automated and streamlined data extraction processes.\"\n      }\n    ],\n    \"suggested_next_steps\": [\n      \"Explore our case studies\",\n      \"Book a demo\"\n    ],\n    \"confidence\": 0.95\n  },\n  \"metadata\": {\n    \"agent_name\": \"Website Navigator Agent\",\n    \"timestamp\": \"2024-06-15T18:23:57Z\"\n  }\n}"
+}

@@ -1,0 +1,30 @@
+{
+  "agent_name": "Demo Booking Agent",
+  "agent_id": "69691d59a5272eccb326afd2",
+  "test_message": "I'd like to book a demo. My name is Sarah Johnson, email sarah.johnson@acmecorp.com, company is Acme Corp, and we need help with document processing automation",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-01-15T17:04:52.716129",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "message": "Thank you, Sarah! I have your details as follows:\n- Name: Sarah Johnson\n- Email: sarah.johnson@acmecorp.com\n- Company: Acme Corp\n- Use Case: Document processing automation\nCould you please let me know your preferred date and time for the demo? If you\u2019re unsure, I can suggest a few available time slots.",
+      "collected_info": {
+        "name": "Sarah Johnson",
+        "email": "sarah.johnson@acmecorp.com",
+        "company": "Acme Corp",
+        "use_case": "Document processing automation",
+        "preferred_datetime": null
+      },
+      "completion_status": "collecting",
+      "next_question": "What is your preferred date and time for the demo?",
+      "booking_confirmed": false
+    },
+    "metadata": {
+      "agent_name": "Demo Booking Agent",
+      "timestamp": "2024-06-12T11:03:54Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"message\": \"Thank you, Sarah! I have your details as follows:\\n- Name: Sarah Johnson\\n- Email: sarah.johnson@acmecorp.com\\n- Company: Acme Corp\\n- Use Case: Document processing automation\\nCould you please let me know your preferred date and time for the demo? If you\u2019re unsure, I can suggest a few available time slots.\",\n    \"collected_info\": {\n      \"name\": \"Sarah Johnson\",\n      \"email\": \"sarah.johnson@acmecorp.com\",\n      \"company\": \"Acme Corp\",\n      \"use_case\": \"Document processing automation\",\n      \"preferred_datetime\": null\n    },\n    \"completion_status\": \"collecting\",\n    \"next_question\": \"What is your preferred date and time for the demo?\",\n    \"booking_confirmed\": false\n  },\n  \"metadata\": {\n    \"agent_name\": \"Demo Booking Agent\",\n    \"timestamp\": \"2024-06-12T11:03:54Z\"\n  }\n}"
+}

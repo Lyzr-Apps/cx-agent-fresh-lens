@@ -1,0 +1,163 @@
+{
+  "workflow_name": "Customer Experience Management System",
+  "created_at": "2026-01-15",
+  "workflow_type": "manager_subagent",
+  "status": "complete",
+  "knowledge_base": {
+    "rag_id": "69691d25091c20f43ed34abc",
+    "rag_name": "lyzrwebsiteknowledgebaseru1x",
+    "collection_name": "lyzrwebsiteknowledgebaseru1x",
+    "website_crawled": "https://www.lyzr.ai",
+    "crawl_job_id": "crawl_6951314166_aed8a915",
+    "description": "Knowledge base containing content from www.lyzr.ai including features, solutions, case studies, and product information"
+  },
+  "agents": {
+    "manager": {
+      "agent_id": "69691db19ea90559bbf3d292",
+      "name": "Customer Experience Manager",
+      "type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1,
+      "has_knowledge_base": false,
+      "has_tools": false,
+      "managed_agents": [
+        {
+          "id": "69691d3aa5272eccb326afce",
+          "name": "Website Navigator Agent"
+        },
+        {
+          "id": "69691d59a5272eccb326afd2",
+          "name": "Demo Booking Agent"
+        },
+        {
+          "id": "69691d799ea90559bbf3d291",
+          "name": "Email Outreach Agent"
+        }
+      ],
+      "response_schema": "response_schemas/customer_experience_manager_response.json"
+    },
+    "sub_agents": [
+      {
+        "agent_id": "69691d3aa5272eccb326afce",
+        "name": "Website Navigator Agent",
+        "type": "sub_agent",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "temperature": 0.5,
+        "top_p": 0.95,
+        "has_knowledge_base": true,
+        "rag_id": "69691d25091c20f43ed34abc",
+        "has_tools": false,
+        "response_schema": "response_schemas/website_navigator_agent_response.json"
+      },
+      {
+        "agent_id": "69691d59a5272eccb326afd2",
+        "name": "Demo Booking Agent",
+        "type": "sub_agent",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "temperature": 0.3,
+        "top_p": 1,
+        "has_knowledge_base": false,
+        "has_tools": false,
+        "response_schema": "response_schemas/demo_booking_agent_response.json"
+      },
+      {
+        "agent_id": "69691d799ea90559bbf3d291",
+        "name": "Email Outreach Agent",
+        "type": "sub_agent",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "temperature": 0.6,
+        "top_p": 0.95,
+        "has_knowledge_base": true,
+        "rag_id": "69691d25091c20f43ed34abc",
+        "has_tools": true,
+        "tools": [
+          {
+            "tool_name": "gmail",
+            "tool_source": "composio",
+            "action_names": ["GMAIL_SEND_EMAIL"]
+          }
+        ],
+        "response_schema": "response_schemas/email_outreach_agent_response.json"
+      }
+    ]
+  },
+  "workflow_graph": {
+    "nodes": [
+      {
+        "id": "visitor_input",
+        "type": "Input",
+        "label": "Visitor Chat",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "experience_manager",
+        "type": "Agent",
+        "label": "Customer Experience Manager",
+        "nodeCategory": "agent",
+        "agent_id": "69691db19ea90559bbf3d292"
+      },
+      {
+        "id": "navigator_agent",
+        "type": "Agent",
+        "label": "Website Navigator Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69691d3aa5272eccb326afce"
+      },
+      {
+        "id": "booking_agent",
+        "type": "Agent",
+        "label": "Demo Booking Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69691d59a5272eccb326afd2"
+      },
+      {
+        "id": "outreach_agent",
+        "type": "Agent",
+        "label": "Email Outreach Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69691d799ea90559bbf3d291"
+      },
+      {
+        "id": "response_output",
+        "type": "Output",
+        "label": "Visitor Response",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "visitor_input",
+        "target": "experience_manager"
+      },
+      {
+        "source": "experience_manager",
+        "target": "navigator_agent"
+      },
+      {
+        "source": "experience_manager",
+        "target": "booking_agent"
+      },
+      {
+        "source": "experience_manager",
+        "target": "outreach_agent"
+      },
+      {
+        "source": "navigator_agent",
+        "target": "response_output"
+      },
+      {
+        "source": "booking_agent",
+        "target": "response_output"
+      },
+      {
+        "source": "outreach_agent",
+        "target": "response_output"
+      }
+    ]
+  }
+}

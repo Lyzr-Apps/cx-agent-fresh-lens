@@ -1,0 +1,95 @@
+{
+  "agent_name": "Email Outreach Agent",
+  "agent_id": "69691d799ea90559bbf3d291",
+  "agent_purpose": "assistant",
+  "description": "Generates personalized sales emails with case studies and solutions. Creates HTML email content with relevant success stories and ROI metrics.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "email_generated": "boolean",
+      "subject_line": "string",
+      "email_body": "string",
+      "case_studies_included": [
+        {
+          "title": "string",
+          "industry": "string",
+          "outcome": "string"
+        }
+      ],
+      "suggested_solutions": [
+        "string"
+      ],
+      "email_sent": "boolean",
+      "send_confirmation": "null"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "email_generated": true,
+      "subject_line": "Boost Efficiency & Reduce Costs with Lyzr\u2019s AI Agent Platform",
+      "email_body": "<p>Hi there,</p><p>Thanks for reaching out! I understand your interest in learning how Lyzr\u2019s solutions can help address operational inefficiencies and drive better outcomes for your organization.</p><p><strong>How Lyzr Addresses Your Challenges</strong><br>Lyzr\u2019s Agent Studio enables you to deploy modular, AI-powered agents that automate repetitive tasks, deliver faster customer responses, and improve workflow accuracy. Our tools are designed for easy bolt-on integration with your existing systems, ensuring minimal disruption and rapid results.</p><p><strong>Success Story: Movate Unified AI Pod for SDLC Automation</strong><br>One of our clients, Movate, leveraged Lyzr\u2019s unified AI pods to automate software development lifecycle processes, resulting in:</p><ul><li>30% faster release cycles</li><li>40% reduction in manual errors</li><li>Significant improvement in cross-departmental collaboration</li></ul><p><strong>Customer Service Automation for Banking</strong><br>Another organization adopted our AI Banking Customer Service Agent, automating up to 90% of support queries. This led to:</p><ul><li>Major reduction in support costs</li><li>Higher CSAT scores due to faster, more accurate responses</li><li>Freeing staff to focus on high-impact work</li></ul><p><strong>Quantified Benefits</strong></p><ul><li><b>Cost Reductions:</b> Up to 50% automation of routine processes lowers operational expenses.</li><li><b>Time Savings:</b> 40-60% decrease in turnaround time for core workflows.</li><li><b>Scalable Integration:</b> Easily deploy agents across departments or platforms as demands grow.</li></ul><p><strong>Let\u2019s Get Started</strong><br>Would you like to see Lyzr in action? I\u2019d be happy to schedule a personalized demo or consultation to explore your specific needs and outline the best-fit solution.</p><p>Best regards,<br>Lyzr Sales Outreach Team</p>",
+      "case_studies_included": [
+        {
+          "title": "How Movate Built a Unified AI Pod for SDLC Automation with Lyzr",
+          "industry": "Software Development",
+          "outcome": "30% faster release cycles, 40% reduction in errors"
+        },
+        {
+          "title": "AI Banking Customer Service Agent",
+          "industry": "Banking",
+          "outcome": "Automated 90% of support queries, major cost reduction"
+        }
+      ],
+      "suggested_solutions": [
+        "Lyzr Agent Studio",
+        "AI Customer Service Agents",
+        "Unified AI Pods"
+      ],
+      "email_sent": false,
+      "send_confirmation": null
+    },
+    "metadata": {
+      "agent_name": "Email Outreach Agent",
+      "timestamp": "2024-06-12T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-15T17:06:28.886184",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "email_generated": true,
+      "subject_line": "Boost Efficiency & Reduce Costs with Lyzr\u2019s AI Agent Platform",
+      "email_body": "<p>Hi there,</p><p>Thanks for reaching out! I understand your interest in learning how Lyzr\u2019s solutions can help address operational inefficiencies and drive better outcomes for your organization.</p><p><strong>How Lyzr Addresses Your Challenges</strong><br>Lyzr\u2019s Agent Studio enables you to deploy modular, AI-powered agents that automate repetitive tasks, deliver faster customer responses, and improve workflow accuracy. Our tools are designed for easy bolt-on integration with your existing systems, ensuring minimal disruption and rapid results.</p><p><strong>Success Story: Movate Unified AI Pod for SDLC Automation</strong><br>One of our clients, Movate, leveraged Lyzr\u2019s unified AI pods to automate software development lifecycle processes, resulting in:</p><ul><li>30% faster release cycles</li><li>40% reduction in manual errors</li><li>Significant improvement in cross-departmental collaboration</li></ul><p><strong>Customer Service Automation for Banking</strong><br>Another organization adopted our AI Banking Customer Service Agent, automating up to 90% of support queries. This led to:</p><ul><li>Major reduction in support costs</li><li>Higher CSAT scores due to faster, more accurate responses</li><li>Freeing staff to focus on high-impact work</li></ul><p><strong>Quantified Benefits</strong></p><ul><li><b>Cost Reductions:</b> Up to 50% automation of routine processes lowers operational expenses.</li><li><b>Time Savings:</b> 40-60% decrease in turnaround time for core workflows.</li><li><b>Scalable Integration:</b> Easily deploy agents across departments or platforms as demands grow.</li></ul><p><strong>Let\u2019s Get Started</strong><br>Would you like to see Lyzr in action? I\u2019d be happy to schedule a personalized demo or consultation to explore your specific needs and outline the best-fit solution.</p><p>Best regards,<br>Lyzr Sales Outreach Team</p>",
+      "case_studies_included": [
+        {
+          "title": "How Movate Built a Unified AI Pod for SDLC Automation with Lyzr",
+          "industry": "Software Development",
+          "outcome": "30% faster release cycles, 40% reduction in errors"
+        },
+        {
+          "title": "AI Banking Customer Service Agent",
+          "industry": "Banking",
+          "outcome": "Automated 90% of support queries, major cost reduction"
+        }
+      ],
+      "suggested_solutions": [
+        "Lyzr Agent Studio",
+        "AI Customer Service Agents",
+        "Unified AI Pods"
+      ],
+      "email_sent": false,
+      "send_confirmation": null
+    },
+    "metadata": {
+      "agent_name": "Email Outreach Agent",
+      "timestamp": "2024-06-12T12:00:00Z"
+    }
+  }
+}

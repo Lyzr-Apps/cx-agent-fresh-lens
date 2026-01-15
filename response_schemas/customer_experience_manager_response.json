@@ -1,0 +1,63 @@
+{
+  "agent_name": "Customer Experience Manager",
+  "agent_id": "69691db19ea90559bbf3d292",
+  "agent_purpose": "manager",
+  "description": "Manager agent that coordinates visitor journey and routes to sub-agents. Returns comprehensive answers with website navigation links and next steps.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "manager_message": "string",
+      "routing_decision": {
+        "agent_to_invoke": "null",
+        "reason": "string",
+        "visitor_intent": "string"
+      },
+      "conversation_stage": "string",
+      "context_summary": "string",
+      "next_action": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "manager_message": "Hello! Welcome to Lyzr. How can I assist you today? Are you interested in exploring our products, booking a demo, or would you like some information sent to you? Please let me know your preferences so I can guide you effectively.",
+      "routing_decision": {
+        "agent_to_invoke": null,
+        "reason": "The visitor's intent is not clear yet. Awaiting clarification to determine the most appropriate sub-agent.",
+        "visitor_intent": "General Chat"
+      },
+      "conversation_stage": "greeting",
+      "context_summary": "Initiated conversation. Awaiting visitor input to understand their needs.",
+      "next_action": "Wait for the visitor to specify their request or area of interest."
+    },
+    "metadata": {
+      "agent_name": "Customer Experience Manager",
+      "timestamp": "2024-06-15T11:22:54.000Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-15T17:06:00.495149",
+  "test_message_used": "Process this request and coordinate sub-agents",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "manager_message": "Hello! Welcome to Lyzr. How can I assist you today? Are you interested in exploring our products, booking a demo, or would you like some information sent to you? Please let me know your preferences so I can guide you effectively.",
+      "routing_decision": {
+        "agent_to_invoke": null,
+        "reason": "The visitor's intent is not clear yet. Awaiting clarification to determine the most appropriate sub-agent.",
+        "visitor_intent": "General Chat"
+      },
+      "conversation_stage": "greeting",
+      "context_summary": "Initiated conversation. Awaiting visitor input to understand their needs.",
+      "next_action": "Wait for the visitor to specify their request or area of interest."
+    },
+    "metadata": {
+      "agent_name": "Customer Experience Manager",
+      "timestamp": "2024-06-15T11:22:54.000Z"
+    }
+  }
+}

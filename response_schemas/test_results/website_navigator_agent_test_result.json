@@ -1,0 +1,42 @@
+{
+  "agent_name": "Website Navigator Agent",
+  "agent_id": "69691d3aa5272eccb326afce",
+  "test_message": "Can you tell me about Lyzr's solutions for data extraction and how they help enterprises?",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-01-15T17:04:46.511936",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "answer": "Lyzr offers advanced AI-driven solutions for data extraction, designed to help enterprises automate, secure, and scale how they gather information from a variety of sources. Leveraging agentic AI architectures, Lyzr enables the deployment of autonomous agents that can extract, process, and integrate data from both structured and unstructured sources\u2014such as documents, APIs, emails, and more. Key benefits for enterprises include:\n\n- High Efficiency: Lyzr's agents automate routine extraction tasks, rapidly processing large volumes of data and freeing up human teams for more strategic work.\n- Secure Operations: Built on AWS-native infrastructure, every extraction process follows strict security protocols including IAM-based access, encryption with AWS KMS, and isolated execution to ensure sensitive data remains protected.\n- Scalability & Flexibility: Whether dealing with customer onboarding, regulatory reporting, or multi-departmental data needs, Lyzr agents can be customized and scaled to meet enterprise workflows and compliance requirements.\n- Reliable Compliance: The platform provides built-in audit trails and continuous monitoring, helping enterprises adhere to industry regulations (like GDPR, SOC2, HIPAA) during data extraction processes.\n\nEnterprises in sectors like finance, healthcare, and customer operations trust Lyzr to turn complex data extraction into a seamless, automated, and compliant operation. This helps drive faster analytics, better decision-making, and robust governance across critical business functions.",
+      "relevant_sections": [
+        {
+          "section_name": "Features",
+          "url": "/features",
+          "description": "Discover how Lyzr's automation and security features support enterprise data extraction and compliance."
+        },
+        {
+          "section_name": "Solutions",
+          "url": "/solutions",
+          "description": "See industry-specific use cases and how Lyzr streamlines data workflows for diverse enterprise needs."
+        },
+        {
+          "section_name": "Case Studies",
+          "url": "/case-studies",
+          "description": "Explore examples of how enterprises leverage Lyzr for secure, automated data extraction at scale."
+        }
+      ],
+      "suggested_next_steps": [
+        "Explore our case studies",
+        "Book a demo"
+      ],
+      "confidence": 0.95
+    },
+    "metadata": {
+      "agent_name": "Website Navigator Agent",
+      "timestamp": "2024-06-13T14:22:51Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"answer\": \"Lyzr offers advanced AI-driven solutions for data extraction, designed to help enterprises automate, secure, and scale how they gather information from a variety of sources. Leveraging agentic AI architectures, Lyzr enables the deployment of autonomous agents that can extract, process, and integrate data from both structured and unstructured sources\u2014such as documents, APIs, emails, and more. Key benefits for enterprises include:\\n\\n- High Efficiency: Lyzr's agents automate routine extraction tasks, rapidly processing large volumes of data and freeing up human teams for more strategic work.\\n- Secure Operations: Built on AWS-native infrastructure, every extraction process follows strict security protocols including IAM-based access, encryption with AWS KMS, and isolated execution to ensure sensitive data remains protected.\\n- Scalability & Flexibility: Whether dealing with customer onboarding, regulatory reporting, or multi-departmental data needs, Lyzr agents can be customized and scaled to meet enterprise workflows and compliance requirements.\\n- Reliable Compliance: The platform provides built-in audit trails and continuous monitoring, helping enterprises adhere to industry regulations (like GDPR, SOC2, HIPAA) during data extraction processes.\\n\\nEnterprises in sectors like finance, healthcare, and customer operations trust Lyzr to turn complex data extraction into a seamless, automated, and compliant operation. This helps drive faster analytics, better decision-making, and robust governance across critical business functions.\",\n    \"relevant_sections\": [\n      {\n        \"section_name\": \"Features\",\n        \"url\": \"/features\",\n        \"description\": \"Discover how Lyzr's automation and security features support enterprise data extraction and compliance.\"\n      },\n      {\n        \"section_name\": \"Solutions\",\n        \"url\": \"/solutions\",\n        \"description\": \"See industry-specific use cases and how Lyzr streamlines data workflows for diverse enterprise needs.\"\n      },\n      {\n        \"section_name\": \"Case Studies\",\n        \"url\": \"/case-studies\",\n        \"description\": \"Explore examples of how enterprises leverage Lyzr for secure, automated data extraction at scale.\"\n      }\n    ],\n    \"suggested_next_steps\": [\n      \"Explore our case studies\",\n      \"Book a demo\"\n    ],\n    \"confidence\": 0.95\n  },\n  \"metadata\": {\n    \"agent_name\": \"Website Navigator Agent\",\n    \"timestamp\": \"2024-06-13T14:22:51Z\"\n  }\n}"
+}

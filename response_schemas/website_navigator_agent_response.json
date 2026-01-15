@@ -1,0 +1,94 @@
+{
+  "agent_name": "Website Navigator Agent",
+  "agent_id": "69691d3aa5272eccb326afce",
+  "agent_purpose": "assistant",
+  "description": "Guides visitors through lyzr.ai content using knowledge base. Provides detailed answers about Lyzr's solutions with links to relevant website sections.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "relevant_sections": [
+        {
+          "section_name": "string",
+          "url": "string",
+          "description": "string"
+        }
+      ],
+      "suggested_next_steps": [
+        "string"
+      ],
+      "confidence": "number"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "answer": "Hello! Welcome to Lyzr.ai. We provide advanced AI agents, automation, and agentic solutions tailored for enterprises and teams. Whether you're interested in boosting marketing efficiency, automating customer support, or enhancing banking workflows with predictive analytics, Lyzr offers modular, secure, and highly customizable platforms. For example, our Agent Studio lets you build AI agents for content creation, customer onboarding, financial analysis, and more\u2014enabling companies to scale operations while reducing costs and ensuring data privacy.\n\nTo get an in-depth overview of our product features, you can explore dedicated sections like Features, Solutions by Industry, and Case Studies where we showcase real-world examples such as predictive analytics applied in banking and multi-agent architectures for web development.",
+      "relevant_sections": [
+        {
+          "section_name": "Features",
+          "url": "/features",
+          "description": "Provides details on Lyzr's core capabilities, agent orchestration, automation, and privacy controls."
+        },
+        {
+          "section_name": "Solutions",
+          "url": "/solutions",
+          "description": "Highlights how Lyzr addresses industry-specific challenges with tailored AI agents."
+        },
+        {
+          "section_name": "Case Studies",
+          "url": "/case-studies",
+          "description": "Real-world success stories that illustrate the impact of Lyzr's technology on clients' operations."
+        }
+      ],
+      "suggested_next_steps": [
+        "Explore our case studies",
+        "Book a demo"
+      ],
+      "confidence": 0.95
+    },
+    "metadata": {
+      "agent_name": "Website Navigator Agent",
+      "timestamp": "2024-06-09T19:18:31Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-15T17:06:11.021744",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "answer": "Hello! Welcome to Lyzr.ai. We provide advanced AI agents, automation, and agentic solutions tailored for enterprises and teams. Whether you're interested in boosting marketing efficiency, automating customer support, or enhancing banking workflows with predictive analytics, Lyzr offers modular, secure, and highly customizable platforms. For example, our Agent Studio lets you build AI agents for content creation, customer onboarding, financial analysis, and more\u2014enabling companies to scale operations while reducing costs and ensuring data privacy.\n\nTo get an in-depth overview of our product features, you can explore dedicated sections like Features, Solutions by Industry, and Case Studies where we showcase real-world examples such as predictive analytics applied in banking and multi-agent architectures for web development.",
+      "relevant_sections": [
+        {
+          "section_name": "Features",
+          "url": "/features",
+          "description": "Provides details on Lyzr's core capabilities, agent orchestration, automation, and privacy controls."
+        },
+        {
+          "section_name": "Solutions",
+          "url": "/solutions",
+          "description": "Highlights how Lyzr addresses industry-specific challenges with tailored AI agents."
+        },
+        {
+          "section_name": "Case Studies",
+          "url": "/case-studies",
+          "description": "Real-world success stories that illustrate the impact of Lyzr's technology on clients' operations."
+        }
+      ],
+      "suggested_next_steps": [
+        "Explore our case studies",
+        "Book a demo"
+      ],
+      "confidence": 0.95
+    },
+    "metadata": {
+      "agent_name": "Website Navigator Agent",
+      "timestamp": "2024-06-09T19:18:31Z"
+    }
+  }
+}

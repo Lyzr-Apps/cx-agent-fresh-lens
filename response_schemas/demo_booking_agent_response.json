@@ -1,0 +1,69 @@
+{
+  "agent_name": "Demo Booking Agent",
+  "agent_id": "69691d59a5272eccb326afd2",
+  "agent_purpose": "assistant",
+  "description": "Collects demo booking information from visitors. Tracks collected information, completion status, and confirms bookings.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "message": "string",
+      "collected_info": {
+        "name": "null",
+        "email": "null",
+        "company": "null",
+        "use_case": "null",
+        "preferred_datetime": "null"
+      },
+      "completion_status": "string",
+      "next_question": "string",
+      "booking_confirmed": "boolean"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "message": "Hello! I'd be happy to help you book a demo with Lyzr.ai. May I please start by getting your full name?",
+      "collected_info": {
+        "name": null,
+        "email": null,
+        "company": null,
+        "use_case": null,
+        "preferred_datetime": null
+      },
+      "completion_status": "collecting",
+      "next_question": "May I have your full name?",
+      "booking_confirmed": false
+    },
+    "metadata": {
+      "agent_name": "Demo Booking Agent",
+      "timestamp": "2024-06-14T15:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-15T17:06:13.330753",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "message": "Hello! I'd be happy to help you book a demo with Lyzr.ai. May I please start by getting your full name?",
+      "collected_info": {
+        "name": null,
+        "email": null,
+        "company": null,
+        "use_case": null,
+        "preferred_datetime": null
+      },
+      "completion_status": "collecting",
+      "next_question": "May I have your full name?",
+      "booking_confirmed": false
+    },
+    "metadata": {
+      "agent_name": "Demo Booking Agent",
+      "timestamp": "2024-06-14T15:30:00Z"
+    }
+  }
+}
